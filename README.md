@@ -16,7 +16,7 @@
 ### 前置模组
 
 - 自定义枪械永续
-	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [Github Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
+	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [GitHub Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
 - PlayerAnimator
 	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | [Modrinth](https://modrinth.com/mod/playeranimator)
 
@@ -45,7 +45,7 @@ This mod is a player animation addon for [Custom Gun Continued](https://github.c
 ### Prerequisites
 
 - Custom Gun Continued
-	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [Github Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
+	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [GitHub Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
 - PlayerAnimator
 	- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | [Modrinth](https://modrinth.com/mod/playeranimator)
 
